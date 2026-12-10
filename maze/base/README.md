@@ -6,9 +6,6 @@ Since it uses a 6mm peg hole, it is compatible with the support pillars, removin
 
 ![](./../../assets/images/vertex-base.jpg)
 
-If you prefer not to the 3D print the base,
-[these base tiles](https://swglobes.com/products/micromouse-maze-tile) are fully compatible with MM3D.
-
 ## Print Settings
 
 Orient the part so the dovetails face up as they would when assembled.
@@ -22,7 +19,7 @@ Orient the part so the dovetails face up as they would when assembled.
 ## Assembly
 
 > [!NOTE]
-> If you are placing a ramp in a cell, inserts are not required underneath,
+> If you are placing a ramp in a cell, inserts are not required underneath;
 > the ramp can straddle the connectors.
 
 ![](./../../assets/images/vertex-base-assembled.jpg)
